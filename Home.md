@@ -1,3 +1,3 @@
 
-- [Table of existing models]
+- [[Table of existing models]]
 
