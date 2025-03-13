@@ -1,4 +1,4 @@
 
-- [[What is S1?]]
+- [[What is s1?]]
 - [[Table of existing models]]
 - [[Evaluation data sets]]
