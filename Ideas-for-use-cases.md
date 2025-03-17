@@ -19,13 +19,16 @@ returned (through "the usual document retrieval process", however that
 works) and incorporated into the context of the query to the LLM.
 
 
-
 ## B. Not necessarily small models
 
-### 1. Unstructured GP records to structured
+### 1. Translate unstructured GP records to structured
 
-Make SNOMED structured records from unstructured GP patient
-records. Challenge here is (a) getting hold of GP records; as
-importantly (b) figuring out how to evaluate the result.
+Make SNOMED (?) structured records from unstructured GP patient
+records. Challenge here is (a) getting hold of GP records; and perhaps
+as importantly (b) figuring out how to evaluate the result.
 
+### 2. Provide explanation of the result of a statistical inference
 
+I [JG] do not see how this one is supposed to work. One proposed
+option is something around an existing model for predicting hospital
+readmissions. 
