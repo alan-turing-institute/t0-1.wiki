@@ -8,4 +8,4 @@
 
 ## Admin
 
-- [[Connection to Azure]]
+- [[Connecting to Azure]]
