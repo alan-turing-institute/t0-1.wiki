@@ -1,5 +1,5 @@
 
 - [[What is s1?]]
 - [[Table of existing models]]
-- [[Evaluation data sets]]
+- [[Simple list of evaluation data sets]]
 - [[Ideas for use-cases]]
