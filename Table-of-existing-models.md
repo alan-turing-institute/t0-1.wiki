@@ -18,6 +18,6 @@ Key:
 | Qwen2.5 Base           |               |        |     |            | W | - |                                                                                           |
 | Claude 3.5 Sonnet      | Anthropic     |        |     |            |   |   |                                                                                           |
 | Gemini 2.0 Flash Think | Google        |        | Y   |            | - | - |                                                                                           |
-| Sky-T1                 | NovaSky (UCB) |        |     |            | W | D |                                                                                           |
-| S*                     | NovaSky (UCB) |        |     |            |   |   |                                                                                           |
+| Sky-T1                 | NovaSky (UCB) |        |     |            | W | D | [Repo](https://github.com/NovaSky-AI/SkyThought?tab=readme-ov-file)   and [Model](https://huggingface.co/NovaSky-AI/Sky-T1-7B)                                                                                        |
+| S*                     | NovaSky (UCB) |        |     |            |   |   | [Paper](https://arxiv.org/pdf/2502.14382) and [Repo](https://github.com/NovaSky-AI/SkyThought/tree/main/skythought/test-time-scaling)                                                                                        |
 | Bespoke-32B            |               |        |     |            |   |   |                                                                                           |
