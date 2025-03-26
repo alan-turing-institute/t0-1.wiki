@@ -4,7 +4,11 @@
 - [[What is s1?]]
 - [[Table of existing models]]
 - [[Simple list of evaluation data sets]]
+
+## Use cases
+
 - [[Ideas for use-cases]]
+- [[Terminology]]
 
 ## Admin
 
