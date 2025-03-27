@@ -12,4 +12,5 @@
 
 ## Admin
 
+- [[Connecting to Baskerville]]
 - [[Connecting to Azure]]
