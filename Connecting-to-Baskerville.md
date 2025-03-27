@@ -1,3 +1,9 @@
+## Getting started
+
+https://docs.baskerville.ac.uk/
+
+## Our project
+
 Our Baskerville "project" is https://admin.baskerville.ac.uk/project/vjgo8416-llmscaffold
 
 You need an account: ask David LJ.
@@ -14,7 +20,7 @@ Maybe to "load" various "modules"
 
 Internet access is enabled: Can `git clone`, download model from HuggingFace, etc.
 
-### Questions
+## Questions
 
 - Where are the various folders?
 - Is there common disk space for the project?
