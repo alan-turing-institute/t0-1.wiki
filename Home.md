@@ -10,7 +10,7 @@
 - [[Ideas for use-cases]]
 - [[Terminology]]
 
-## Admin
+## Compute
 
 - [[Connecting to Baskerville]]
 - [[Connecting to Azure]]
