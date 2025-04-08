@@ -14,3 +14,4 @@
 
 - [[Connecting to Baskerville]]
 - [[Connecting to Azure]]
+- [[Our Azure subscription]]
